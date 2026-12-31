@@ -7,7 +7,6 @@ import sys
 BRANCH = os.environ["GITHUB_REF_NAME"]   # 깨어난 브랜치
 TRIGGER = os.environ["GITHUB_SHA"]       # 나를 깨운 커밋
 ME = ["-c", "user.name=서진", "-c", "user.email=seojin@oreum.example"]
-os.environ["TZ"] = "Asia/Seoul"          # 기계의 시계는 UTC다. 커밋 시각을 한국 시각으로 찍는다
 
 
 def git(*args, check=True):
