@@ -1,0 +1,7 @@
+name: 당직 (시험용)
+description: push를 받은 저장소를 처음부터 읽고 한마디를 커밋한다
+runs:
+  using: composite
+  steps:
+    - run: python3 "$GITHUB_ACTION_PATH/duty.py"
+      shell: bash
